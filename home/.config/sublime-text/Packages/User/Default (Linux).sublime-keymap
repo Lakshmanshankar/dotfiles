@@ -18,5 +18,16 @@
 	{
 		"keys":["alt+b"],
 		"command":"toggle_side_bar",
-	}
+	},
+	{
+        "keys": ["space", "space"],
+        "command": "show_overlay",
+        "args": {
+            "overlay": "goto",
+            "show_files": true
+        },
+        "context": [
+            { "key": "vi_command_mode" }
+        ]
+    }
 ]

@@ -11,7 +11,7 @@
       # ── Language runtimes 
       langPkgs = with pkgs; [
         go_1_25
-        nodejs_22
+        nodejs_24
         pnpm
       ];
 
@@ -49,6 +49,7 @@
         jq            # JSON processor
         jnv           # interactive Jq
         wl-clipboard  # we love clipboard
+        typst         # typst language 
       ];
 
       # ── Version control 

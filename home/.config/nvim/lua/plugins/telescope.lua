@@ -18,7 +18,7 @@ return {
   config = function()
     require("telescope").setup {
       defaults = {
-        file_ignore_patterns = { "node_modules", "target", ".git" },
+        file_ignore_patterns = { "node_modules", "target", ".git",".obsidian" },
         layout_strategy = "horizontal",
         sorting_strategy = "descending",
         prompt_prefix = "   ",

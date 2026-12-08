@@ -7,6 +7,7 @@ local map = vim.keymap.set
 map("n", ";", ":", { desc = "CMD enter command mode" })
 map("i", "jk", "<ESC>")
 
+map("n", "<leader>mv", "<cmd>RenderMarkdown toggle<CR>", { desc = "Toggle Markdown View" })
 -- SPLIT
 map("n", "<leader>|", "<cmd>vsp<CR>", { desc = "vertical split" })
 map("n", "<leader>-", "<cmd>sp<CR>", { desc = "horizontal split" })
@@ -21,7 +22,7 @@ end, { desc = "format files" })
 map("n", "<leader>ud", "<cmd>lua vim.diagnostic.disable()<CR>", { desc = "disable diagnostic" })
 map("n", "<leader>ue", "<cmd>lua vim.diagnostic.enable()<CR>", { desc = "disable diagnostic" })
 map("n", "<leader>cha", "<cmd>TSToggle highlight<CR>", { desc = "enable code highlight" })
-
+map("t", "<Esc>", [[<C-\><C-n><C-w>k]], { desc = "go to pane from inline terminal" })
 -- TELESCOPE GIT
 map("n", "<leader>gc", "<cmd>Telescope git_commits<CR>", { desc = "Git commits" })
 map("n", "<leader>gs", "<cmd>Telescope git_status<CR>", { desc = "Git Status" })
@@ -29,7 +30,7 @@ map("n", "<leader>gb", function()
   package.loaded.gitsigns.blame_line()
 end, { desc = "Git blame_line" })
 
-map('n', '<C-t>', require('telescope.builtin').resume, { desc = 'Resume last Telescope picker' })   
+map("n", "<C-t>", require("telescope.builtin").resume, { desc = "Resume last Telescope picker" })
 
 map("n", "<leader>tw", "<cmd>set wrap!<CR>", { desc = "Toggle wrap" })
 

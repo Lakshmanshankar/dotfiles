@@ -53,3 +53,6 @@ export PATH="$BUN_INSTALL/bin:$PATH"
 
 # Added by Antigravity CLI installer
 export PATH="/home/lakshman/.local/bin:$PATH"
+
+# kimi-code
+export PATH="/home/lakshman/.kimi-code/bin:$PATH"

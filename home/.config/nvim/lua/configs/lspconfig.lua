@@ -23,4 +23,14 @@ vim.lsp.config("pylsp", {
 
 vim.lsp.enable "pylsp"
 
+vim.lsp.config("rust_analyzer", {
+  settings = {
+    ["rust-analyzer"] = {
+      cargo = { allFeatures = true },
+      check = { command = "clippy" },
+    },
+  },
+})
+
+vim.lsp.enable { "rust_analyzer" }
 -- read :h vim.lsp.config for changing options of lsp servers

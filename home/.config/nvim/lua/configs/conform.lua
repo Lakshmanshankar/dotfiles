@@ -7,6 +7,7 @@ local options = {
     json = { "biome" },
     typescriptreact = { "biome" },
     python = { "black" },
+    rust = { "rustfmt" },
   },
 
   format_on_save = {

@@ -1,0 +1,1319 @@
+{
+	"file_history":
+	[
+		"/home/lakshman/Documents/Assets Sheet - Sheet1.csv",
+		"/run/media/lakshman/free/Documents/Brainrot/Pagewrite/dev/doppler.md",
+		"/run/media/lakshman/free/Documents/Brainrot/Pagewrite/dev/inferno/github-intergration.md",
+		"/run/media/lakshman/free/Documents/Brainrot/.obsidian/app.json",
+		"/run/media/lakshman/free/Documents/Brainrot/Journal/2026/October.md",
+		"/home/lakshman/dotfiles/home/.config/sublime-text/Packages/GitHub Theme/GitHub Dark.sublime-theme",
+		"/home/lakshman/dotfiles/home/.config/sublime-text/Packages/User/GitHub Dark.sublime-theme",
+		"/run/media/lakshman/free/Documents/Brainrot/Journal/2026/June.md",
+		"/home/lakshman/dotfiles/home/.config/sublime-text/Packages/Default/Preferences.sublime-settings",
+		"/home/lakshman/dotfiles/home/.config/sublime-text/Packages/User/Preferences.sublime-settings",
+		"/home/lakshman/dotfiles/home/.config/sublime-text/Packages/Default/Default (Linux).sublime-keymap",
+		"/home/lakshman/dotfiles/home/.config/sublime-text/Packages/User/Default (Linux).sublime-keymap"
+	],
+	"folder_history":
+	[
+		"/run/media/lakshman/free/Documents/Brainrot"
+	],
+	"last_version": 4215,
+	"last_window_id": 4,
+	"log_indexing": false,
+	"next_update_check": 1795237384,
+	"settings":
+	{
+		"new_window_full_screen": false,
+		"new_window_height": 600.0,
+		"new_window_maximized": true,
+		"new_window_position":
+		[
+			0.0,
+			73.0
+		],
+		"new_window_settings":
+		{
+			"auto_complete":
+			{
+				"selected_items":
+				[
+				]
+			},
+			"build_system_choices":
+			[
+			],
+			"build_varint": "",
+			"command_palette":
+			{
+				"height": 0.0,
+				"last_filter": "",
+				"selected_items":
+				[
+					[
+						"set synt makr",
+						"Set Syntax: Markdown"
+					],
+					[
+						"theme",
+						"UI: Select Color Scheme"
+					],
+					[
+						"prefer",
+						"Preferences: Settings"
+					],
+					[
+						"package",
+						"Package Control: Install Package"
+					],
+					[
+						"key",
+						"Preferences: Key Bindings"
+					],
+					[
+						"package install",
+						"Package Control: Install Package"
+					],
+					[
+						"install ",
+						"Package Control: Install Package"
+					]
+				],
+				"width": 0.0
+			},
+			"console":
+			{
+				"height": 0.0,
+				"history":
+				[
+				]
+			},
+			"distraction_free":
+			{
+				"menu_visible": true,
+				"show_minimap": false,
+				"show_open_files": false,
+				"show_tabs": false,
+				"side_bar_visible": false,
+				"status_bar_visible": false
+			},
+			"file_history":
+			[
+				"/home/lakshman/Documents/Assets Sheet - Sheet1.csv",
+				"/run/media/lakshman/free/Documents/Brainrot/Pagewrite/dev/doppler.md",
+				"/run/media/lakshman/free/Documents/Brainrot/Pagewrite/dev/inferno/github-intergration.md",
+				"/run/media/lakshman/free/Documents/Brainrot/.obsidian/app.json",
+				"/run/media/lakshman/free/Documents/Brainrot/Journal/2026/October.md",
+				"/run/media/lakshman/free/Documents/Brainrot/Journal/2026/June.md"
+			],
+			"find":
+			{
+				"height": 63.0
+			},
+			"find_in_files":
+			{
+				"height": 0.0,
+				"where_history":
+				[
+				]
+			},
+			"find_state":
+			{
+				"case_sensitive": false,
+				"find_history":
+				[
+					" \n"
+				],
+				"highlight": true,
+				"in_selection": false,
+				"preserve_case": false,
+				"regex": false,
+				"replace_history":
+				[
+				],
+				"reverse": false,
+				"scrollbar_highlights": true,
+				"show_context": true,
+				"use_buffer2": true,
+				"use_gitignore": true,
+				"whole_word": false,
+				"wrap": true
+			},
+			"incremental_find":
+			{
+				"height": 63.0
+			},
+			"input":
+			{
+				"height": 60.0
+			},
+			"menu_visible": true,
+			"output.find_results":
+			{
+				"height": 0.0,
+				"history":
+				[
+				]
+			},
+			"pinned_build_system": "",
+			"replace":
+			{
+				"height": 122.0
+			},
+			"save_all_on_build": true,
+			"select_file":
+			{
+				"height": 0.0,
+				"last_filter": "",
+				"selected_items":
+				[
+					[
+						"dopp",
+						"Pagewrite/dev/doppler.md"
+					],
+					[
+						"app",
+						".obsidian/app.json"
+					],
+					[
+						"octo",
+						"Journal/2026/October.md"
+					],
+					[
+						"june",
+						"Journal/2026/June.md"
+					],
+					[
+						"octor",
+						"Journal/2026/October.md"
+					]
+				],
+				"width": 0.0
+			},
+			"select_project":
+			{
+				"height": 0.0,
+				"last_filter": "",
+				"selected_items":
+				[
+				],
+				"width": 0.0
+			},
+			"select_symbol":
+			{
+				"height": 0.0,
+				"last_filter": "",
+				"selected_items":
+				[
+				],
+				"width": 0.0
+			},
+			"show_minimap": true,
+			"show_open_files": false,
+			"show_tabs": true,
+			"side_bar_visible": true,
+			"side_bar_width": 287.0,
+			"status_bar_visible": true,
+			"template_settings":
+			{
+			}
+		},
+		"new_window_width": 800.0
+	},
+	"windows":
+	[
+		{
+			"auto_complete":
+			{
+				"selected_items":
+				[
+				]
+			},
+			"buffers":
+			[
+				{
+					"contents": "# Goals\n\n1. Study masters in finland.\n2. Build a house\n\n<Spacer />\n\n<Expand title=\"Savings as of now @Oct 21, 2026\" open=\"false\">\n| Basis | Amount |\n| --- | --- |\n| LA- MF & Stocks | 2,30,000 |\n| LA - Bank | 1,40,000 |\n| BR - Bank | 48,000 |\n| BR - MF & Stocks | 30,000 |\n| DAD - Bank | 5,88,000 |\n| DAD - Uncredited | 1,40,000 |\n| PA - Investments | 22,00,000 |\n| Total |  |\n<Spacer/>\n</Expand>\n\n<Expand title=\"Income per month\" open=\"false\">\n| Person | Amount |\n| --- | --- |\n| LA + | 47,000 |\n| BR + | 23,000 |\n| DAD + | 25-30K |\n| Expenses per month (-) | 20-25K |\n| Total |  |\n\n<Spacer />\n</Expand>\n\n## Masters in finland.\n\nApplication period starts on Dec 14 to Jan 7 for tampere university (our safe option). For other universities - Application period starts at Jan 7, 2027 - Jan 21, 2027. Document submission by Jan 28. \n\n### Target universities\n\n1. University of oulu\n   1. Masters in Software engineering and information systems\n   2. Masters in computer science and engineering.\n2. University of Turku\n   1. Masters in ICT: Software engineering\n3. University of eastern finland\n   1. Masters degree programme in information technology.\n4. Åbo akademi\n   1. Masters degree in information techonlogy\n5. Tampere university\n   1. Masters degree programme in Human techonlogy interaction\n\n**Admission Criteria:** \n\n1. **Language requirements:** For students from india, we don't need to take IELTS or TOFEL. We can use the medium of instruction certificate to satisfy the language requirements.\n2. **Is 3 year degree accepted:** Based on the research all the universities above will only ask for 180ECTS or atleast 3 years of full time study and the bachelors degree that let the students to study masters in the country where the degree is issued.\n\n<Callout icon=\"💡\" variant=\"note\">\nAll the university specific requirements and all are tracked separately in notion, things like Motivation letter, motivation video and all. Deadlines for each unversity. \n</Callout>\n\n**Cost of studying masters:**\n\n| Basis | Amount |\n| --- | --- |\n| Tuition fee for two year | €14,000 to €16,000 |\n| Residence permit deposit for year 1 | €9,600 |\n| Cost of living for year 2 | €9,600 |\n| Visa fee | €600 |\n| Flight charges | €400 |\n| Miscellaneous | €200 to €300 |\n| Application fee | €400 |\n| Medical insurance | €300-400 |\n| Total |  |\n\n### Permanent residence requirements \n\nTo be updated: \n\nBased on the new rules published on Jan 2026, Students can apply for permanent residence without waiting for 6 years. The requirement as follows:\n\n1. Complete a masters degree in a finnish unversity or UAS(in our case university)\n2. 15ECTS of finnish language or A2 level of finnish certificate (Satifactory level)\n3. Condition:\n   1. If we secure an employment before graduating, we can get the Permanent residence based on the university graduate grounds for type A permit\n   2. If I don't get a job, then apply for job seeker visa, then get a job then use it as a valid grounds for type A permit. (Job seeker permit is issued for the period of two years)\n   3. This can be job from any sector but it has to satisfy the minimum income requirements.\n\n### Funding the masters\n\nSBI Global EdVantage loan for 25Laksh, I'm planning to use our savings for the first year residence permit requirements.\n\n<Spacer />",
+					"settings":
+					{
+						"buffer_size": 3294,
+						"line_ending": "Unix",
+						"name": "# Goals"
+					},
+					"undo_stack":
+					[
+						[
+							7,
+							1,
+							"",
+							null,
+							"AQAAAAAAAAAAAAAAvwwAAAAAAAAAAAAA",
+							"BAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8L8AAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwvwAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							22,
+							1,
+							"nv_vi_paste",
+							{
+								"before_cursor": false,
+								"count": 1,
+								"mode": "mode_internal_normal",
+								"register": "\""
+							},
+							"AQAAAHUAAAAAAAAApAAAAAAAAAAAAAAA",
+							"BAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8L8AAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwvwAAAAABAAAAdAAAAAAAAAB0AAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							31,
+							1,
+							"nv_vi_d",
+							{
+								"count": 1,
+								"mode": "mode_visual",
+								"register": "\""
+							},
+							"AQAAAFQAAAAAAAAAVAAAAAAAAAAfAAAAU2F2aW5ncyBhcyBvZiBub3cgQE9jdCAyMSwgMjAyNg",
+							"BAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8L8AAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwvwAAAAABAAAAcwAAAAAAAABUAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							42,
+							1,
+							"nv_vi_paste",
+							{
+								"before_cursor": false,
+								"count": 1,
+								"mode": "mode_visual",
+								"register": "\""
+							},
+							"AQAAAGUAAAAAAAAAhAAAAAAAAAAQAAAASW5jb21lIHBlciBtb250aA",
+							"BAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8L8AAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwvwAAAAABAAAAZQAAAAAAAAB1AAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							45,
+							1,
+							"nv_vi_d",
+							{
+								"count": 1,
+								"mode": "mode_internal_normal",
+								"motion":
+								{
+									"motion": "nv_vi_k",
+									"motion_args":
+									{
+										"count": 1,
+										"mode": "mode_internal_normal"
+									}
+								},
+								"register": "\""
+							},
+							"AQAAAE8AAAAAAAAATwAAAAAAAAAGAAAACiMjIyAK",
+							"BAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8L8AAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwvwAAAAABAAAAUwAAAAAAAABTAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							53,
+							1,
+							"sequence",
+							{
+								"commands":
+								[
+									[
+										"nv_vi_big_a",
+										{
+											"count": 1,
+											"mode": "mode_internal_normal",
+											"register": "\""
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": "\n\n"
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": "<"
+										}
+									],
+									[
+										"insert_completion",
+										{
+											"completion": "Spacer",
+											"format": "text",
+											"keep_prefix": false,
+											"must_insert": true,
+											"trigger": "Spacer"
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": ">"
+										}
+									]
+								]
+							},
+							"BQAAAIMBAAAAAAAAhAEAAAAAAAAAAAAAhAEAAAAAAACFAQAAAAAAAAAAAACFAQAAAAAAAIYBAAAAAAAAAAAAAIYBAAAAAAAAjAEAAAAAAAAAAAAAjAEAAAAAAACNAQAAAAAAAAAAAAA",
+							"BAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8L8AAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwvwAAAAABAAAAdwEAAAAAAAB3AQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							56,
+							1,
+							"insert",
+							{
+								"characters": "/"
+							},
+							"AQAAAIwBAAAAAAAAjQEAAAAAAAAAAAAA",
+							"BAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8L8AAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwvwAAAAABAAAAjAEAAAAAAACMAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							62,
+							1,
+							"sequence",
+							{
+								"commands":
+								[
+									[
+										"nv_vi_big_a",
+										{
+											"count": 1,
+											"mode": "mode_internal_normal",
+											"register": "\""
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": "\n<"
+										}
+									],
+									[
+										"close_tag",
+										{
+											"insert_slash": true
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": "ex"
+										}
+									],
+									[
+										"left_delete",
+										null
+									],
+									[
+										"left_delete",
+										null
+									]
+								]
+							},
+							"BwAAAI4BAAAAAAAAjwEAAAAAAAAAAAAAjwEAAAAAAACQAQAAAAAAAAAAAACQAQAAAAAAAJgBAAAAAAAAAAAAAJgBAAAAAAAAmQEAAAAAAAAAAAAAmQEAAAAAAACaAQAAAAAAAAAAAACZAQAAAAAAAJkBAAAAAAAAAQAAAHiYAQAAAAAAAJgBAAAAAAAAAQAAAGU",
+							"BAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8L8AAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwvwAAAAABAAAAjAEAAAAAAACMAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							65,
+							1,
+							"nv_vi_dd",
+							{
+								"count": 1,
+								"mode": "mode_internal_normal",
+								"register": "\""
+							},
+							"AQAAAIQBAAAAAAAAhAEAAAAAAAABAAAACg",
+							"BAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8L8AAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwvwAAAAABAAAAhAEAAAAAAACEAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							74,
+							2,
+							"nv_vi_dd",
+							{
+								"count": 1,
+								"mode": "mode_internal_normal",
+								"register": "\""
+							},
+							"AgAAAAAAAAAAAAAAAAAAAAAAAAALAAAAPFNwYWNlciAvPgoAAAAAAAAAAAAAAAAAAAAAAQAAAAo",
+							"BAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8L8AAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwvwAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							8,
+							1,
+							"sequence",
+							{
+								"commands":
+								[
+									[
+										"nv_enter_insert_mode",
+										{
+											"count": 1,
+											"mode": "mode_select",
+											"register": "\""
+										}
+									],
+									[
+										"nv_vi_j",
+										{
+											"count": 1,
+											"mode": "mode_insert"
+										}
+									],
+									[
+										"left_delete",
+										null
+									]
+								]
+							},
+							"AgAAANMMAAAAAAAA0wwAAAAAAAABAAAAIOIJAAAAAAAA4gkAAAAAAAABAAAAIA",
+							"AwAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8L8AAAAAAgAAAOIJAAAAAAAA5AkAAAAAAAAAAAAAAADwv9MMAAAAAAAA1QwAAAAAAAAAAAAAAADwvw"
+						],
+						[
+							12,
+							1,
+							"",
+							null,
+							"AQAAAM4IAAAAAAAA0QgAAAAAAAAAAAAA",
+							"AwAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8L8AAAAAAQAAAM4IAAAAAAAAzggAAAAAAAAAAAAAAADwvw"
+						],
+						[
+							17,
+							1,
+							"nv_vi_dd",
+							{
+								"count": 1,
+								"mode": "mode_internal_normal",
+								"register": "\""
+							},
+							"AQAAANAIAAAAAAAA0AgAAAAAAAABAAAACg",
+							"AwAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8L8AAAAAAQAAANAIAAAAAAAA0AgAAAAAAAAAAAAAAADwvw"
+						],
+						[
+							19,
+							2,
+							"nv_vi_dd",
+							{
+								"count": 1,
+								"mode": "mode_internal_normal",
+								"register": "\""
+							},
+							"AgAAAM8IAAAAAAAAzwgAAAAAAAABAAAACs8IAAAAAAAAzwgAAAAAAAABAAAACg",
+							"AwAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8L8AAAAAAQAAAM8IAAAAAAAAzwgAAAAAAAAAAAAAAADwvw"
+						]
+					]
+				},
+				{
+					"contents": "\n\nFinancials\n\nCurrent: 3,60,000 \n\n48,400 + 10,000 \n\n4,18,000\n1,00,000\n5,80,000\n--------\n1160\n\n*6 \n2,76,000\n2,76,000 \n1,50,000\n--------\n\ncurl --url 'https://inferno-api.lakshmanshankarc.workers.dev/api/notes' \\\n  -H 'sec-ch-ua-platform: \"Linux\"' \\\n  -H 'authorization: Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjkwNGIwZjkxYmU2ZWIwODY3ZGFiYmFhYjU4N2RmYzJlMzNmMDBhMjQiLCJ0eXAiOiJKV1QifQ.eyJuYW1lIjoiTEFLU0hNQU5TSEFOS0FSIEMiLCJwaWN0dXJlIjoiaHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSWxYMWljaU1wUjBIeVVQRmpnOGQ4RngyUmhIa0R2UGFRQk1LTjRGSWRnV0NvT2R3PXM5Ni1jIiwiaXNzIjoiaHR0cHM6Ly9zZWN1cmV0b2tlbi5nb29nbGUuY29tL3Nhbml0eS1mcmVlZm9ybSIsImF1ZCI6InNhbml0eS1mcmVlZm9ybSIsImF1dGhfdGltZSI6MTc5MTc4MDA5MiwidXNlcl9pZCI6InNCZ0VkR3ZvQkxmQ1h0Wm5TeVl3TTdydFNnZjEiLCJzdWIiOiJzQmdFZEd2b0JMZkNYdFpuU3lZd003cnRTZ2YxIiwiaWF0IjoxNzkyOTMwMjgxLCJleHAiOjE3OTI5MzM4ODEsImVtYWlsIjoibGFrc2htYW5zaGFua2FyY0BnbWFpbC5jb20iLCJlbWFpbF92ZXJpZmllZCI6dHJ1ZSwiZmlyZWJhc2UiOnsiaWRlbnRpdGllcyI6eyJnb29nbGUuY29tIjpbIjExMTY2MjIxNTI5OTgyODMwNjM2MiJdLCJlbWFpbCI6WyJsYWtzaG1hbnNoYW5rYXJjQGdtYWlsLmNvbSJdfSwic2lnbl9pbl9wcm92aWRlciI6Imdvb2dsZS5jb20ifX0.WAgc1YiR_LywRp0w2GSsPfmmBLwfy1CXiv-cFNoSgQZrzKg0F4An6_lTHOd7ezQHdOpBEF5HPAN6-78WcOQ5AxjTUD5JjptebbNhojANWQO2zvAYqFKZuAYsmMVHApF9qui3KpixMKYYAYQcFUafZAqUf_pCkf2b2tQC0YOySPan99f_bz1-b0zZsy2_D2RtUQf4jIFQXawXIXKtda6ff2-VGcYjhmn0zoJ2m7qO49R2sdAiIXks7q0cLZT_76jBLwbg_zVOhPJFiJvPr2icnMrFDjY8dtjXm4gApmjXsPkJmzVqmX3ivkpEW-Cj2xdhBq_tHj3Mfh2fjtjD0JAfEg' \\\n  -H 'Referer: https://www.pagewrite.cc/' \\\n  -H 'User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36' \\\n  -H 'sec-ch-ua: \"Brave\";v=\"155\", \"Chromium\";v=\"155\", \"Not(A:Brand\";v=\"24\"' \\\n  -H 'sec-ch-ua-mobile: ?0'\n\n",
+					"settings":
+					{
+						"buffer_size": 1730,
+						"line_ending": "Unix"
+					},
+					"undo_stack":
+					[
+						[
+							69,
+							1,
+							"sequence",
+							{
+								"commands":
+								[
+									[
+										"insert",
+										{
+											"characters": "\n\nFinal"
+										}
+									],
+									[
+										"left_delete",
+										null
+									],
+									[
+										"insert",
+										{
+											"characters": "ncials"
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": "\n\nCurr"
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": "ent;"
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": " "
+										}
+									],
+									[
+										"left_delete",
+										null
+									],
+									[
+										"left_delete",
+										null
+									],
+									[
+										"insert",
+										{
+											"characters": ":"
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": " "
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": "3,600"
+										}
+									],
+									[
+										"left_delete",
+										null
+									],
+									[
+										"insert",
+										{
+											"characters": ",000"
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": " "
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": "\n\n"
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": "48"
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": ",400"
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": " +"
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": " 100"
+										}
+									],
+									[
+										"left_delete",
+										null
+									],
+									[
+										"insert",
+										{
+											"characters": ",000"
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": " "
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": "\n\n"
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": "4,28"
+										}
+									],
+									[
+										"left_delete",
+										null
+									],
+									[
+										"left_delete",
+										null
+									],
+									[
+										"insert",
+										{
+											"characters": "18,000"
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": "\n"
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": "1,00,000"
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": "\n"
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": "7,"
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": "50,00"
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": "0"
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": "\n\n"
+										}
+									],
+									[
+										"left_delete",
+										null
+									],
+									[
+										"insert",
+										{
+											"characters": "--------"
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": "\n\n"
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": "*6"
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": " "
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": "\n"
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": "2,76"
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": ",000"
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": "\n"
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": "2,76,"
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": "000"
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": " "
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": "\n------"
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": "--"
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": "\n\n"
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": "APIR"
+										}
+									],
+									[
+										"left_delete",
+										null
+									],
+									[
+										"left_delete",
+										null
+									],
+									[
+										"insert",
+										{
+											"characters": "RIL"
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": " -"
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": " RESIDEN"
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": "CE"
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": " PERMIT"
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": " Fun"
+										}
+									]
+								]
+							},
+							"qgAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAQAAAAAAAAACAAAAAAAAAAAAAAACAAAAAAAAAAMAAAAAAAAAAAAAAAMAAAAAAAAABAAAAAAAAAAAAAAABAAAAAAAAAAFAAAAAAAAAAAAAAAFAAAAAAAAAAYAAAAAAAAAAAAAAAYAAAAAAAAABwAAAAAAAAAAAAAABgAAAAAAAAAGAAAAAAAAAAEAAABsBgAAAAAAAAAHAAAAAAAAAAAAAAAHAAAAAAAAAAgAAAAAAAAAAAAAAAgAAAAAAAAACQAAAAAAAAAAAAAACQAAAAAAAAAKAAAAAAAAAAAAAAAKAAAAAAAAAAsAAAAAAAAAAAAAAAsAAAAAAAAADAAAAAAAAAAAAAAADAAAAAAAAAANAAAAAAAAAAAAAAANAAAAAAAAAA4AAAAAAAAAAAAAAA4AAAAAAAAADwAAAAAAAAAAAAAADwAAAAAAAAAQAAAAAAAAAAAAAAAQAAAAAAAAABEAAAAAAAAAAAAAABEAAAAAAAAAEgAAAAAAAAAAAAAAEgAAAAAAAAATAAAAAAAAAAAAAAATAAAAAAAAABQAAAAAAAAAAAAAABQAAAAAAAAAFQAAAAAAAAAAAAAAFQAAAAAAAAAWAAAAAAAAAAAAAAAWAAAAAAAAABcAAAAAAAAAAAAAABYAAAAAAAAAFgAAAAAAAAABAAAAIBUAAAAAAAAAFQAAAAAAAAABAAAAOxUAAAAAAAAAFgAAAAAAAAAAAAAAFgAAAAAAAAAXAAAAAAAAAAAAAAAXAAAAAAAAABgAAAAAAAAAAAAAABgAAAAAAAAAGQAAAAAAAAAAAAAAGQAAAAAAAAAaAAAAAAAAAAAAAAAaAAAAAAAAABsAAAAAAAAAAAAAABsAAAAAAAAAHAAAAAAAAAAAAAAAGwAAAAAAAAAbAAAAAAAAAAEAAAAwGwAAAAAAAAAcAAAAAAAAAAAAAAAcAAAAAAAAAB0AAAAAAAAAAAAAAB0AAAAAAAAAHgAAAAAAAAAAAAAAHgAAAAAAAAAfAAAAAAAAAAAAAAAfAAAAAAAAACAAAAAAAAAAAAAAACAAAAAAAAAAIQAAAAAAAAAAAAAAIQAAAAAAAAAiAAAAAAAAAAAAAAAiAAAAAAAAACMAAAAAAAAAAAAAACMAAAAAAAAAJAAAAAAAAAAAAAAAJAAAAAAAAAAlAAAAAAAAAAAAAAAlAAAAAAAAACYAAAAAAAAAAAAAACYAAAAAAAAAJwAAAAAAAAAAAAAAJwAAAAAAAAAoAAAAAAAAAAAAAAAoAAAAAAAAACkAAAAAAAAAAAAAACkAAAAAAAAAKgAAAAAAAAAAAAAAKgAAAAAAAAArAAAAAAAAAAAAAAArAAAAAAAAACwAAAAAAAAAAAAAACwAAAAAAAAALQAAAAAAAAAAAAAALQAAAAAAAAAuAAAAAAAAAAAAAAAtAAAAAAAAAC0AAAAAAAAAAQAAADAtAAAAAAAAAC4AAAAAAAAAAAAAAC4AAAAAAAAALwAAAAAAAAAAAAAALwAAAAAAAAAwAAAAAAAAAAAAAAAwAAAAAAAAADEAAAAAAAAAAAAAADEAAAAAAAAAMgAAAAAAAAAAAAAAMgAAAAAAAAAzAAAAAAAAAAAAAAAzAAAAAAAAADQAAAAAAAAAAAAAADQAAAAAAAAANQAAAAAAAAAAAAAANQAAAAAAAAA2AAAAAAAAAAAAAAA2AAAAAAAAADcAAAAAAAAAAAAAADcAAAAAAAAAOAAAAAAAAAAAAAAANwAAAAAAAAA3AAAAAAAAAAEAAAA4NgAAAAAAAAA2AAAAAAAAAAEAAAAyNgAAAAAAAAA3AAAAAAAAAAAAAAA3AAAAAAAAADgAAAAAAAAAAAAAADgAAAAAAAAAOQAAAAAAAAAAAAAAOQAAAAAAAAA6AAAAAAAAAAAAAAA6AAAAAAAAADsAAAAAAAAAAAAAADsAAAAAAAAAPAAAAAAAAAAAAAAAPAAAAAAAAAA9AAAAAAAAAAAAAAA9AAAAAAAAAD4AAAAAAAAAAAAAAD4AAAAAAAAAPwAAAAAAAAAAAAAAPwAAAAAAAABAAAAAAAAAAAAAAABAAAAAAAAAAEEAAAAAAAAAAAAAAEEAAAAAAAAAQgAAAAAAAAAAAAAAQgAAAAAAAABDAAAAAAAAAAAAAABDAAAAAAAAAEQAAAAAAAAAAAAAAEQAAAAAAAAARQAAAAAAAAAAAAAARQAAAAAAAABGAAAAAAAAAAAAAABGAAAAAAAAAEcAAAAAAAAAAAAAAEcAAAAAAAAASAAAAAAAAAAAAAAASAAAAAAAAABJAAAAAAAAAAAAAABJAAAAAAAAAEoAAAAAAAAAAAAAAEoAAAAAAAAASwAAAAAAAAAAAAAASwAAAAAAAABMAAAAAAAAAAAAAABMAAAAAAAAAE0AAAAAAAAAAAAAAE0AAAAAAAAATgAAAAAAAAAAAAAATgAAAAAAAABPAAAAAAAAAAAAAABPAAAAAAAAAFAAAAAAAAAAAAAAAE8AAAAAAAAATwAAAAAAAAABAAAACk8AAAAAAAAAUAAAAAAAAAAAAAAAUAAAAAAAAABRAAAAAAAAAAAAAABRAAAAAAAAAFIAAAAAAAAAAAAAAFIAAAAAAAAAUwAAAAAAAAAAAAAAUwAAAAAAAABUAAAAAAAAAAAAAABUAAAAAAAAAFUAAAAAAAAAAAAAAFUAAAAAAAAAVgAAAAAAAAAAAAAAVgAAAAAAAABXAAAAAAAAAAAAAABXAAAAAAAAAFgAAAAAAAAAAAAAAFgAAAAAAAAAWQAAAAAAAAAAAAAAWQAAAAAAAABaAAAAAAAAAAAAAABaAAAAAAAAAFsAAAAAAAAAAAAAAFsAAAAAAAAAXAAAAAAAAAAAAAAAXAAAAAAAAABdAAAAAAAAAAAAAABdAAAAAAAAAF4AAAAAAAAAAAAAAF4AAAAAAAAAXwAAAAAAAAAAAAAAXwAAAAAAAABgAAAAAAAAAAAAAABgAAAAAAAAAGEAAAAAAAAAAAAAAGEAAAAAAAAAYgAAAAAAAAAAAAAAYgAAAAAAAABjAAAAAAAAAAAAAABjAAAAAAAAAGQAAAAAAAAAAAAAAGQAAAAAAAAAZQAAAAAAAAAAAAAAZQAAAAAAAABmAAAAAAAAAAAAAABmAAAAAAAAAGcAAAAAAAAAAAAAAGcAAAAAAAAAaAAAAAAAAAAAAAAAaAAAAAAAAABpAAAAAAAAAAAAAABpAAAAAAAAAGoAAAAAAAAAAAAAAGoAAAAAAAAAawAAAAAAAAAAAAAAawAAAAAAAABsAAAAAAAAAAAAAABsAAAAAAAAAG0AAAAAAAAAAAAAAG0AAAAAAAAAbgAAAAAAAAAAAAAAbgAAAAAAAABvAAAAAAAAAAAAAABvAAAAAAAAAHAAAAAAAAAAAAAAAHAAAAAAAAAAcQAAAAAAAAAAAAAAcQAAAAAAAAByAAAAAAAAAAAAAAByAAAAAAAAAHMAAAAAAAAAAAAAAHMAAAAAAAAAdAAAAAAAAAAAAAAAdAAAAAAAAAB1AAAAAAAAAAAAAAB1AAAAAAAAAHYAAAAAAAAAAAAAAHYAAAAAAAAAdwAAAAAAAAAAAAAAdwAAAAAAAAB4AAAAAAAAAAAAAAB4AAAAAAAAAHkAAAAAAAAAAAAAAHkAAAAAAAAAegAAAAAAAAAAAAAAegAAAAAAAAB7AAAAAAAAAAAAAAB7AAAAAAAAAHwAAAAAAAAAAAAAAHwAAAAAAAAAfQAAAAAAAAAAAAAAfQAAAAAAAAB+AAAAAAAAAAAAAAB9AAAAAAAAAH0AAAAAAAAAAQAAAFJ8AAAAAAAAAHwAAAAAAAAAAQAAAEl8AAAAAAAAAH0AAAAAAAAAAAAAAH0AAAAAAAAAfgAAAAAAAAAAAAAAfgAAAAAAAAB/AAAAAAAAAAAAAAB/AAAAAAAAAIAAAAAAAAAAAAAAAIAAAAAAAAAAgQAAAAAAAAAAAAAAgQAAAAAAAACCAAAAAAAAAAAAAACCAAAAAAAAAIMAAAAAAAAAAAAAAIMAAAAAAAAAhAAAAAAAAAAAAAAAhAAAAAAAAACFAAAAAAAAAAAAAACFAAAAAAAAAIYAAAAAAAAAAAAAAIYAAAAAAAAAhwAAAAAAAAAAAAAAhwAAAAAAAACIAAAAAAAAAAAAAACIAAAAAAAAAIkAAAAAAAAAAAAAAIkAAAAAAAAAigAAAAAAAAAAAAAAigAAAAAAAACLAAAAAAAAAAAAAACLAAAAAAAAAIwAAAAAAAAAAAAAAIwAAAAAAAAAjQAAAAAAAAAAAAAAjQAAAAAAAACOAAAAAAAAAAAAAACOAAAAAAAAAI8AAAAAAAAAAAAAAI8AAAAAAAAAkAAAAAAAAAAAAAAAkAAAAAAAAACRAAAAAAAAAAAAAACRAAAAAAAAAJIAAAAAAAAAAAAAAJIAAAAAAAAAkwAAAAAAAAAAAAAAkwAAAAAAAACUAAAAAAAAAAAAAACUAAAAAAAAAJUAAAAAAAAAAAAAAJUAAAAAAAAAlgAAAAAAAAAAAAAA",
+							"AwAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8L8AAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwvw"
+						],
+						[
+							74,
+							1,
+							"nv_vi_d",
+							{
+								"count": 1,
+								"mode": "mode_visual",
+								"register": "\""
+							},
+							"AQAAAHoAAAAAAAAAegAAAAAAAAAcAAAAQVBSSUwgLSBSRVNJREVOQ0UgUEVSTUlUIEZ1bg",
+							"AwAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8L8AAAAAAQAAAJYAAAAAAAAAegAAAAAAAAAAAAAAAADwvw"
+						],
+						[
+							93,
+							1,
+							"insert",
+							{
+								"characters": "1160"
+							},
+							"BAAAAFgAAAAAAAAAWQAAAAAAAAAAAAAAWQAAAAAAAABaAAAAAAAAAAAAAABaAAAAAAAAAFsAAAAAAAAAAAAAAFsAAAAAAAAAXAAAAAAAAAAAAAAA",
+							"AwAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8L8AAAAAAQAAAFgAAAAAAAAAWAAAAAAAAAAAAAAAAADwvw"
+						],
+						[
+							99,
+							1,
+							"sequence",
+							{
+								"commands":
+								[
+									[
+										"left_delete",
+										null
+									],
+									[
+										"left_delete",
+										null
+									],
+									[
+										"left_delete",
+										null
+									],
+									[
+										"insert",
+										{
+											"characters": "5,88"
+										}
+									],
+									[
+										"left_delete",
+										null
+									]
+								]
+							},
+							"CAAAAEgAAAAAAAAASAAAAAAAAAABAAAANUcAAAAAAAAARwAAAAAAAAABAAAALEYAAAAAAAAARgAAAAAAAAABAAAAN0YAAAAAAAAARwAAAAAAAAAAAAAARwAAAAAAAABIAAAAAAAAAAAAAABIAAAAAAAAAEkAAAAAAAAAAAAAAEkAAAAAAAAASgAAAAAAAAAAAAAASQAAAAAAAABJAAAAAAAAAAEAAAA4",
+							"AwAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8L8AAAAAAQAAAEkAAAAAAAAASQAAAAAAAAAAAAAAAADwvw"
+						],
+						[
+							103,
+							1,
+							"sequence",
+							{
+								"commands":
+								[
+									[
+										"nv_vi_big_a",
+										{
+											"count": 1,
+											"mode": "mode_internal_normal",
+											"register": "\""
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": "\n"
+										}
+									]
+								]
+							},
+							"AQAAAFwAAAAAAAAAXQAAAAAAAAAAAAAA",
+							"AwAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8L8AAAAAAQAAAFoAAAAAAAAAWgAAAAAAAAAAAAAAAADwvw"
+						],
+						[
+							107,
+							1,
+							"sequence",
+							{
+								"commands":
+								[
+									[
+										"nv_vi_big_a",
+										{
+											"count": 1,
+											"mode": "mode_internal_normal",
+											"register": "\""
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": "\n"
+										}
+									]
+								]
+							},
+							"AQAAAH0AAAAAAAAAfgAAAAAAAAAAAAAA",
+							"AwAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8L8AAAAAAQAAAHUAAAAAAAAAdQAAAAAAAAAAAAAAAADwvw"
+						],
+						[
+							112,
+							1,
+							"sequence",
+							{
+								"commands":
+								[
+									[
+										"nv_vi_big_a",
+										{
+											"count": 1,
+											"mode": "mode_internal_normal",
+											"register": "\""
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": "\n1,50"
+										}
+									],
+									[
+										"insert",
+										{
+											"characters": ",000"
+										}
+									]
+								]
+							},
+							"CQAAAHQAAAAAAAAAdQAAAAAAAAAAAAAAdQAAAAAAAAB2AAAAAAAAAAAAAAB2AAAAAAAAAHcAAAAAAAAAAAAAAHcAAAAAAAAAeAAAAAAAAAAAAAAAeAAAAAAAAAB5AAAAAAAAAAAAAAB5AAAAAAAAAHoAAAAAAAAAAAAAAHoAAAAAAAAAewAAAAAAAAAAAAAAewAAAAAAAAB8AAAAAAAAAAAAAAB8AAAAAAAAAH0AAAAAAAAAAAAAAA",
+							"AwAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8L8AAAAAAQAAAGsAAAAAAAAAawAAAAAAAAAAAAAAAADwvw"
+						],
+						[
+							28,
+							1,
+							"sequence",
+							{
+								"commands":
+								[
+									[
+										"insert",
+										{
+											"characters": "\n"
+										}
+									]
+								]
+							},
+							"AgAAAIcAAAAAAAAAiAAAAAAAAAAAAAAAiAAAAAAAAADABgAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAACHAAAAAAAAAIcAAAAAAAAAAAAAAAAA8L8"
+						]
+					]
+				}
+			],
+			"build_system": "",
+			"build_system_choices":
+			[
+			],
+			"build_varint": "",
+			"command_palette":
+			{
+				"height": 0.0,
+				"last_filter": "",
+				"selected_items":
+				[
+					[
+						"set synt makr",
+						"Set Syntax: Markdown"
+					],
+					[
+						"theme",
+						"UI: Select Color Scheme"
+					],
+					[
+						"prefer",
+						"Preferences: Settings"
+					],
+					[
+						"package",
+						"Package Control: Install Package"
+					],
+					[
+						"key",
+						"Preferences: Key Bindings"
+					],
+					[
+						"package install",
+						"Package Control: Install Package"
+					],
+					[
+						"install ",
+						"Package Control: Install Package"
+					]
+				],
+				"width": 0.0
+			},
+			"console":
+			{
+				"height": 0.0,
+				"history":
+				[
+				]
+			},
+			"distraction_free":
+			{
+				"menu_visible": true,
+				"show_minimap": false,
+				"show_open_files": false,
+				"show_tabs": false,
+				"side_bar_visible": false,
+				"status_bar_visible": false
+			},
+			"expanded_folders":
+			[
+				"/run/media/lakshman/free/Documents/Brainrot"
+			],
+			"file_history":
+			[
+				"/home/lakshman/Documents/Assets Sheet - Sheet1.csv",
+				"/run/media/lakshman/free/Documents/Brainrot/Pagewrite/dev/doppler.md",
+				"/run/media/lakshman/free/Documents/Brainrot/Pagewrite/dev/inferno/github-intergration.md",
+				"/run/media/lakshman/free/Documents/Brainrot/.obsidian/app.json",
+				"/run/media/lakshman/free/Documents/Brainrot/Journal/2026/October.md",
+				"/run/media/lakshman/free/Documents/Brainrot/Journal/2026/June.md"
+			],
+			"find":
+			{
+				"height": 63.0
+			},
+			"find_in_files":
+			{
+				"height": 0.0,
+				"where_history":
+				[
+				]
+			},
+			"find_state":
+			{
+				"case_sensitive": false,
+				"find_history":
+				[
+					" \n"
+				],
+				"highlight": true,
+				"in_selection": false,
+				"preserve_case": false,
+				"regex": false,
+				"replace_history":
+				[
+				],
+				"reverse": false,
+				"scrollbar_highlights": true,
+				"show_context": true,
+				"use_buffer2": true,
+				"use_gitignore": true,
+				"whole_word": false,
+				"wrap": true
+			},
+			"folders":
+			[
+				{
+					"path": "/run/media/lakshman/free/Documents/Brainrot"
+				}
+			],
+			"groups":
+			[
+				{
+					"sheets":
+					[
+						{
+							"buffer": 0,
+							"semi_transient": false,
+							"settings":
+							{
+								"buffer_size": 3294,
+								"regions":
+								{
+								},
+								"selection":
+								[
+									[
+										2255,
+										2255
+									]
+								],
+								"settings":
+								{
+									"_nv_visual_sel_mode": "mode_visual",
+									"auto_name": "# Goals",
+									"highlight_line": false,
+									"syntax": "Packages/Markdown/Markdown.sublime-syntax",
+									"tab_size": 3,
+									"translate_tabs_to_spaces": true
+								},
+								"translation.x": 0.0,
+								"translation.y": 1370.0,
+								"zoom_level": 1.0
+							},
+							"stack_index": 1,
+							"stack_multiselect": false,
+							"type": "text"
+						},
+						{
+							"buffer": 1,
+							"selected": true,
+							"semi_transient": false,
+							"settings":
+							{
+								"buffer_size": 1730,
+								"regions":
+								{
+								},
+								"selection":
+								[
+									[
+										275,
+										275
+									]
+								],
+								"settings":
+								{
+									"_nv_visual_sel_mode": "mode_visual",
+									"auto_name": "",
+									"default_dir": "/run/media/lakshman/free/Documents/Brainrot",
+									"highlight_line": false,
+									"syntax": "Packages/Text/Plain text.tmLanguage",
+									"tab_size": 2,
+									"translate_tabs_to_spaces": true
+								},
+								"translation.x": 0.0,
+								"translation.y": 0.0,
+								"zoom_level": 1.0
+							},
+							"stack_index": 0,
+							"stack_multiselect": false,
+							"type": "text"
+						}
+					]
+				}
+			],
+			"incremental_find":
+			{
+				"height": 63.0
+			},
+			"input":
+			{
+				"height": 60.0
+			},
+			"layout":
+			{
+				"cells":
+				[
+					[
+						0,
+						0,
+						1,
+						1
+					]
+				],
+				"cols":
+				[
+					0.0,
+					1.0
+				],
+				"rows":
+				[
+					0.0,
+					1.0
+				]
+			},
+			"menu_visible": true,
+			"output.find_results":
+			{
+				"height": 0.0,
+				"history":
+				[
+				]
+			},
+			"pinned_build_system": "",
+			"position": "0,1,0,0,0,0,0,1920,1002,3520,1080,0",
+			"project": "",
+			"replace":
+			{
+				"height": 122.0
+			},
+			"save_all_on_build": true,
+			"select_file":
+			{
+				"height": 0.0,
+				"last_filter": "",
+				"selected_items":
+				[
+					[
+						"dopp",
+						"Pagewrite/dev/doppler.md"
+					],
+					[
+						"app",
+						".obsidian/app.json"
+					],
+					[
+						"octo",
+						"Journal/2026/October.md"
+					],
+					[
+						"june",
+						"Journal/2026/June.md"
+					],
+					[
+						"octor",
+						"Journal/2026/October.md"
+					]
+				],
+				"width": 0.0
+			},
+			"select_project":
+			{
+				"height": 0.0,
+				"last_filter": "",
+				"selected_items":
+				[
+				],
+				"width": 0.0
+			},
+			"select_symbol":
+			{
+				"height": 0.0,
+				"last_filter": "",
+				"selected_items":
+				[
+				],
+				"width": 0.0
+			},
+			"selected_group": 0,
+			"settings":
+			{
+				"_vintageous_last_char_search_character": "m",
+				"_vintageous_last_char_search_command": "vi_f",
+				"_vintageous_reset_during_init": true
+			},
+			"show_minimap": true,
+			"show_open_files": false,
+			"show_tabs": true,
+			"side_bar_visible": true,
+			"side_bar_width": 287.0,
+			"status_bar_visible": true,
+			"template_settings":
+			{
+			},
+			"window_id": 1,
+			"workspace_name": ""
+		}
+	],
+	"workspaces":
+	{
+		"recent_workspaces":
+		[
+		]
+	}
+}
